@@ -100,6 +100,14 @@
 // console.log(ans);
 
 
+//ADD ELEMENT
 let arr=[1,2,3,4,5,6,7];
 arr.splice(2,2,101,102);
 console.log(arr);
+
+
+//DELETE ELEMENT
+arr.splice(3,1);
+
+//REPLACE ELEMENT
+arr.splice(3,1,101);
