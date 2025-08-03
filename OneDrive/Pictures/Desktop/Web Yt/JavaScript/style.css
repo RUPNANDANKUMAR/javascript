@@ -1,5 +1,28 @@
-div {
-    height:50px;
-    width:50px;
-    border:black;
+h1 {
+    color:aqua;
+    font-size:15px;
+    text-decoration:line-through;
+    background-color:yellow; 
+}
+
+p {
+    color:yellow;
+}
+
+button {
+    color:red;
+    background-color:blue;
+}
+
+body {
+    background-color:pink;
+}
+
+#heading1 {
+    color:orange;
+}
+
+
+.heading{
+    color:brown;
 }
