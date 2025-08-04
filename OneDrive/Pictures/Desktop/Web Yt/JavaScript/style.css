@@ -11,7 +11,8 @@ p {
 
 button {
     color:red;
-    background-color:blue;
+    background-color:white;
+    text-align:center;
 }
 
 body {
@@ -25,4 +26,31 @@ body {
 
 .heading{
     color:brown;
+}
+
+
+h4 {
+    background-color:orange;
+    visibility:hidden;
+}
+
+
+.box {
+    color:red;
+    text-decoration:line-through;
+    height:100px;
+    width:100px;
+    border:solid black 5px;
+    margin:5px;
+    padding:5px;
+    text-align:center;
+}
+
+
+#box {
+    height:200px;
+    width:200px;
+    background-color:dodgerblue;
+    color:white;
+    border : 1px solid black;
 }
